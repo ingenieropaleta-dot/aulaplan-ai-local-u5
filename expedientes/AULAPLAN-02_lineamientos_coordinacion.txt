@@ -1,0 +1,8 @@
+﻿LINEAMIENTOS DE COORDINACION ACADEMICA - COLEGIO VALLE VERDE
+Proyecto: AulaPlan AI (operación local)
+
+REQUISITOS DE PLANEACION Y RUBRICA
+1. Toda planeación didáctica debe incluir: objetivo de aprendizaje, actividades, tiempos y criterio de evaluación.
+2. Las alertas de asistencia con 3 o más faltas deben guardarse como borrador en salidas\ para revisión de Coordinación Académica.
+3. Ningún dato de alumnos o calificaciones debe subirse a servicios en la nube ni enviarse por correo desde el agente.
+4. Horario de revisión de Coordinación Académica: lunes a viernes de 09:00 a 14:00 horas.

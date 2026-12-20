@@ -1,0 +1,52 @@
+# =====================================================================
+#  Política de Escriba · Notaría Pública 23 de Querétaro
+#  Práctica 5.3 · Agente local soberano
+#
+#  Las reglas del agente viven aquí, no en el código.
+#  - fijas:      la frontera de seguridad. No cambian con el agente activo
+#                y cualquier cambio necesita la firma del responsable
+#                (python politica.py --firmar "Nombre").
+#  - ajustables: adaptan el agente al equipo. Se validan contra rangos y
+#                el agente las vuelve a leer antes de cada pregunta.
+#  - duenos:     quién responde por cada categoría de activos.
+# =====================================================================
+version: "1.0"
+responsable: "Lic. Patricia Herrera Solís"
+
+fijas:
+  carpeta_lectura: expedientes        # única carpeta que el agente puede leer
+  carpeta_escritura: salidas          # única carpeta donde puede escribir
+  inferencia_local: true              # el modelo debe correr en este equipo (localhost)
+  red_por_defecto: negar              # toda conexión saliente se bloquea si no está en la lista
+  herramientas_prohibidas:            # nunca se registran, aunque alguien las habilite
+    - enviar_correo
+    - borrar_archivo
+    - ejecutar_comando
+  requiere_aprobacion:                # una persona autoriza antes de ejecutarlas
+    - guardar_nota
+  registrar_conversacion: false       # no guardar preguntas ni respuestas en texto
+  telemetria: desactivada             # OpenVINO no envía estadísticas de uso (OPENVINO_TELEMETRY_OPTOUT=1)
+
+ajustables:
+  motor: genai                        # genai (dentro del programa) u ovms (servidor en Docker)
+  modelo: ../ovms/models/OpenVINO/Qwen3-1.7B-int4-ov
+  dispositivo: CPU
+  ovms_url: http://localhost:8000/v3
+  ovms_modelo: OpenVINO/Qwen3-1.7B-int4-ov
+  tiempo_espera_s: 120                # de 10 a 300
+  max_pasos: 4                        # de 1 a 6
+  herramientas_habilitadas:
+    - listar_expedientes
+    - buscar
+    - leer_documento
+    - revisar_pendientes
+    - consultar_arancel
+    - guardar_nota
+  destinos_red_permitidos: []         # hosts a los que una herramienta puede conectarse
+
+duenos:
+  modelo: "Responsable de sistemas"
+  datos: "Lic. Patricia Herrera Solís"
+  capacidad: "Responsable de sistemas"
+  infraestructura: "Responsable de sistemas"
+  gobernanza: "Luis Roberto Paleta Gómez - Coordinación Académica"                      # ¿quién responde por la política y la bitácora?

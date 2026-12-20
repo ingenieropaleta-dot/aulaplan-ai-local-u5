@@ -1,0 +1,17 @@
+NOTARÍA PÚBLICA No. 23 DE QUERÉTARO
+POLÍTICA DE USO DE INTELIGENCIA ARTIFICIAL
+Aprobada por la Lic. Patricia Herrera Solís · Vigente desde febrero de 2026
+
+1. Los expedientes contienen datos personales y patrimoniales de clientes (nombres, CURP, RFC, domicilios, valores de inmuebles, estado civil). Su tratamiento está sujeto a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares y al aviso de privacidad de la notaría.
+
+2. Está prohibido copiar, pegar o subir expedientes, escrituras o identificaciones a asistentes de inteligencia artificial en la nube, a traductores en línea o a cuentas personales.
+
+3. Solo se permite usar asistentes de IA cuyo modelo se ejecute en equipos de la notaría. La inferencia debe ocurrir en un endpoint local (localhost) y el equipo debe estar dentro de la red de la oficina.
+
+4. El asistente puede leer los expedientes y los documentos internos, preparar resúmenes y listas de faltantes, y guardar notas en la carpeta de salidas. No puede enviar correos, borrar archivos ni modificar expedientes.
+
+5. Toda respuesta del asistente es un borrador. Ningún resumen o lista de requisitos se entrega a un cliente sin revisión de la notaria o del abogado responsable.
+
+6. Si el asistente no encuentra la información en los documentos, debe decirlo. No debe inventar requisitos, montos ni plazos.
+
+7. El responsable de sistemas debe registrar el modelo usado, su versión y el equipo donde corre.

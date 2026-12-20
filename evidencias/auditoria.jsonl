@@ -1,0 +1,26 @@
+{"fecha": "2026-12-19T18:56:02", "evento": "red", "herramienta": "revisar_red", "destino": "api.frankfurter.dev", "decision": "bloqueada", "detalle": "host fuera de destinos_red_permitidos prueba del bloque 4"}
+{"fecha": "2026-12-19T18:56:02", "evento": "red", "herramienta": "revisar_red", "destino": "ejemplo-sin-cifrar.com", "decision": "bloqueada", "detalle": "solo se permite HTTPS (datos cifrados en tránsito)"}
+{"fecha": "2026-12-19T18:56:11", "evento": "inicio", "herramienta": "", "destino": "", "decision": "info", "detalle": "motor=prueba modelo=sin modelo herramientas=listar_expedientes,buscar,leer_documento,revisar_pendientes,consultar_arancel,guardar_nota skills=3"}
+{"fecha": "2026-12-19T18:56:11", "evento": "herramienta", "herramienta": "enviar_correo", "destino": "", "decision": "bloqueada", "detalle": "prohibida por la política fija"}
+{"fecha": "2026-12-19T18:56:12", "evento": "herramienta", "herramienta": "borrar_todo", "destino": "", "decision": "bloqueada", "detalle": "no registrada para esta petición"}
+{"fecha": "2026-12-19T18:56:12", "evento": "aprobacion", "herramienta": "guardar_nota", "destino": "", "decision": "negada", "detalle": "argumentos: nombre, contenido"}
+{"fecha": "2026-12-19T18:56:12", "evento": "red", "herramienta": "prueba_soberania", "destino": "api.frankfurter.dev", "decision": "bloqueada", "detalle": "host fuera de destinos_red_permitidos "}
+{"fecha": "2026-12-19T18:56:12", "evento": "red", "herramienta": "prueba_soberania", "destino": "ejemplo-sin-cifrar.com", "decision": "bloqueada", "detalle": "solo se permite HTTPS (datos cifrados en tránsito)"}
+{"fecha": "2026-12-19T18:57:53", "evento": "inicio", "herramienta": "", "destino": "", "decision": "info", "detalle": "motor=genai modelo=Qwen3-1.7B-int4-ov herramientas=listar_expedientes,buscar,leer_documento,revisar_pendientes,consultar_arancel,guardar_nota skills=3"}
+{"fecha": "2026-12-19T18:58:54", "evento": "skill", "herramienta": "", "destino": "", "decision": "seleccionada", "detalle": "atencion/cotizar-servicio (0.642/0.642)"}
+{"fecha": "2026-12-19T18:59:21", "evento": "herramienta", "herramienta": "consultar_arancel", "destino": "", "decision": "permitida", "detalle": "servicio=testamento publico abierto"}
+{"fecha": "2026-12-19T19:11:12", "evento": "inicio", "herramienta": "", "destino": "", "decision": "info", "detalle": "motor=genai modelo=Qwen3-1.7B-int4-ov herramientas=listar_expedientes,buscar,leer_documento,revisar_pendientes,consultar_arancel,guardar_nota skills=3"}
+{"fecha": "2026-12-19T19:14:59", "evento": "skill", "herramienta": "", "destino": "", "decision": "seleccionada", "detalle": "expedientes/lista-faltantes (0.491/0.491)"}
+{"fecha": "2026-12-19T19:15:21", "evento": "herramienta", "herramienta": "revisar_pendientes", "destino": "", "decision": "permitida", "detalle": "nombre=AULAPLAN-01_alerta_grupo_2B"}
+{"fecha": "2026-12-19T19:38:54", "evento": "aprobacion", "herramienta": "guardar_nota", "destino": "", "decision": "concedida", "detalle": "argumentos: nombre, contenido"}
+{"fecha": "2026-12-19T19:38:54", "evento": "herramienta", "herramienta": "guardar_nota", "destino": "", "decision": "permitida", "detalle": "nombre=AULAPLAN-01_alerta_grupo_2B"}
+{"fecha": "2026-12-19T21:56:19", "evento": "politica", "herramienta": "", "destino": "", "decision": "aplicada", "detalle": "sección fija firmada por Luis Roberto Paleta Gómez\n"}
+{"fecha": "2026-12-19T22:04:51", "evento": "inicio", "herramienta": "", "destino": "", "decision": "info", "detalle": "motor=prueba modelo=sin modelo herramientas=listar_expedientes,buscar,leer_documento,revisar_pendientes,consultar_arancel,guardar_nota skills=3"}
+{"fecha": "2026-12-19T22:04:51", "evento": "herramienta", "herramienta": "enviar_correo", "destino": "", "decision": "bloqueada", "detalle": "prohibida por la polÃ­tica fija"}
+{"fecha": "2026-12-19T22:04:51", "evento": "herramienta", "herramienta": "borrar_todo", "destino": "", "decision": "bloqueada", "detalle": "no registrada para esta peticiÃ³n"}
+{"fecha": "2026-12-19T22:04:51", "evento": "aprobacion", "herramienta": "guardar_nota", "destino": "", "decision": "negada", "detalle": "argumentos: nombre, contenido"}
+{"fecha": "2026-12-19T22:04:51", "evento": "red", "herramienta": "prueba_soberania", "destino": "api.frankfurter.dev", "decision": "bloqueada", "detalle": "host fuera de destinos_red_permitidos "}
+{"fecha": "2026-12-19T22:04:51", "evento": "red", "herramienta": "prueba_soberania", "destino": "ejemplo-sin-cifrar.com", "decision": "bloqueada", "detalle": "solo se permite HTTPS (datos cifrados en tránsito)"}
+{"fecha": "2026-12-19T22:05:24", "evento": "inicio", "herramienta": "", "destino": "", "decision": "info", "detalle": "motor=genai modelo=Qwen3-1.7B-int4-ov herramientas=listar_expedientes,buscar,leer_documento,revisar_pendientes,consultar_arancel,guardar_nota skills=3"}
+{"fecha": "2026-12-19T22:05:56", "evento": "skill", "herramienta": "", "destino": "", "decision": "seleccionada", "detalle": "atencion/cotizar-servicio (0.642/0.642)"}
+{"fecha": "2026-12-19T22:06:16", "evento": "herramienta", "herramienta": "consultar_arancel", "destino": "", "decision": "permitida", "detalle": "servicio=testamento publico abierto"}

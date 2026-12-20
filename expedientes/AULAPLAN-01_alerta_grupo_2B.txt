@@ -1,0 +1,12 @@
+﻿REPORTE SINTETICO - COLEGIO VALLE VERDE (AulaPlan AI)
+Grupo: 2B Secundaria | Fecha: 15 de diciembre de 2026
+Datos completamente sintéticos para pruebas locales.
+
+ALUMNOS CON ALERTA DE ASISTENCIA (RIESGO DE REZAGO)
+- Alumna ficticia A (ID: CVV-201): 4 faltas consecutivas, promedio actual 7.2. Pendiente: citatorio a tutor.
+- Alumno ficticio B (ID: CVV-202): 3 faltas en quincena, sin entrega de proyecto de Biología. Pendiente: plan de regularización.
+
+DOCUMENTOS PENDIENTES DEL DOCENTE
+- Rúbrica de evaluación del bloque 2: NO ENTREGADA.
+- Planeación didáctica firmada por Coordinación Académica: PENDIENTE.
+- Lista de asistencia firmada: ENTREGADA.

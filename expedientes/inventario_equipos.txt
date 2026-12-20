@@ -1,0 +1,26 @@
+NOTARÍA PÚBLICA No. 23 DE QUERÉTARO
+INVENTARIO DE EQUIPOS DE CÓMPUTO · noviembre de 2026
+
+EQUIPO 1 · LAPTOP DE RECEPCIÓN
+- Uso actual: agenda, correo, recepción de documentos.
+- Procesador: Intel Core i5 de 10.ª generación, 4 núcleos, 8 hilos.
+- GPU: Intel UHD Graphics integrada (sin VRAM dedicada).
+- NPU: no tiene.
+- RAM: 8 GB.
+- Almacenamiento: disco duro HDD de 1 TB, 310 GB libres.
+- Sistema operativo: Windows 10 Pro.
+- Observación: se calienta y se pone lenta en las tardes.
+
+EQUIPO 2 · LAPTOP DEL ÁREA JURÍDICA
+- Uso actual: redacción de escrituras y consulta del Registro Público.
+- Procesador: Intel Core Ultra 5 125U, 12 núcleos, 14 hilos.
+- GPU: Intel Graphics integrada (comparte la RAM del sistema).
+- NPU: Intel AI Boost.
+- RAM: 16 GB.
+- Almacenamiento: SSD NVMe de 512 GB, 180 GB libres.
+- Sistema operativo: Windows 11 Pro.
+
+PRESUPUESTO
+- No hay presupuesto para comprar equipo nuevo este año.
+- No hay presupuesto para pagar una API de IA por token.
+- Se puede ampliar la RAM del Equipo 1 a 16 GB con un costo aproximado de $1,200 MXN.
