@@ -1,6 +1,0 @@
-﻿fecha,motor,modelo,pregunta,skill,herramientas,segundos_total,tokens_salida,tokens_por_segundo
-2026-12-19 18:59:31,genai,Qwen3-1.7B-int4-ov,(45 caracteres),cotizar-servicio,consultar_arancel,36.4,71,2.0
-2026-12-19 19:15:32,genai,Qwen3-1.7B-int4-ov,(86 caracteres),lista-faltantes,revisar_pendientes,33.2,102,3.1
-2026-12-19 19:39:03,genai,Qwen3-1.7B-int4-ov,(72 caracteres),ninguna,guardar_nota,204.8,139,4.0
-2026-12-19 19:43:30,genai,Qwen3-1.7B-int4-ov,(22 caracteres),ninguna,ninguna,5.0,14,2.8
-2026-12-19 22:06:23,genai,Qwen3-1.7B-int4-ov,(45 caracteres),cotizar-servicio,consultar_arancel,27.1,71,2.6
